@@ -1,6 +1,6 @@
 To retain the sanity of our team members, and optimize our workflow, this project follows a strict code-style guide.
 
-# Project structure
+## Atomic Design
 
 This team uses a component-driven workflow and follows the principles of [Atomic Design](https://bradfrost.com/blog/post/atomic-web-design/) to organize our components in a systematic way. Even if it's originally a design-system principe, it works extremely well with React. Heres TL:DR;
 
@@ -17,3 +17,10 @@ This team uses a component-driven workflow and follows the principles of [Atomic
     - Only the molecules and organisms can set the positions of atoms, but these stacks can’t have any styles of margins and positions;
     - Pages render the components and it’s here that the Atomic Design will be connected to the rest of the application;
 
+For reading purposes, take a look at: https://codeburst.io/atomic-design-with-react-e7aea8152957
+
+## Storybook
+
+This project is component-driven, which means that creating components should be the heart discussion in development. We should aim to create independent reusable components. 
+
+After creating a component, create story in [`stories`](https://github.com/Organisasjonskollegiet/voting-frontend/tree/master/src/stories).  Here should a the different useCases and variants of a component be shown. Each story should also be categorized in one of the atomic categories
