@@ -24,3 +24,6 @@ For reading purposes, take a look at: https://codeburst.io/atomic-design-with-re
 This project is component-driven, which means that creating components should be the heart discussion in development. We should aim to create independent reusable components. 
 
 After creating a component, create story in [`stories`](https://github.com/Organisasjonskollegiet/voting-frontend/tree/master/src/stories).  Here should a the different useCases and variants of a component be shown. Each story should also be categorized in one of the atomic categories
+
+## Cypress
+?
